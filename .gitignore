@@ -1,0 +1,19 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# AWS SAM build output
+.aws-sam/
+
+# Secrets
+.env
+.env.*
+
+# Load test raw data (large)
+loadtest/results.csv
+loadtest/start_epoch
+loadtest/end_epoch
+
+.DS_Store
